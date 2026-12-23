@@ -9,6 +9,7 @@ require("hs.ipc")
 
 require("modules.desktop_toggle").start()
 require("modules.globalprotect_banish").start()
+require("modules.sso_outlook_close").start()
 require("modules.desktop_nav").start()
 require("modules.fix_external_display").start()
 
