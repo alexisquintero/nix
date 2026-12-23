@@ -90,11 +90,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797728546,
-        "narHash": "sha256-/hoxj7rcPxlqLJGdFq0Ly0T1fB7Ee96GDmgNaDVVuXc=",
+        "lastModified": 1798007257,
+        "narHash": "sha256-uit7Tsbt6tsddq9c9x35T2RFe1e6+brMVBhFEgr5iQU=",
         "owner": "alexisquintero",
         "repo": "nvim",
-        "rev": "f6d9319feafe4555d1c0be754da645359b52f5b1",
+        "rev": "cdf3e0a9192ccc0260b93e5f7ba03a0271d5b61b",
         "type": "github"
       },
       "original": {
