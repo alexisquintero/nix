@@ -40,11 +40,6 @@ in
         autoupdate = true;
       };
 
-      core = {
-        fsmonitor      = true;
-        untrackedCache = true;
-      };
-
       push.autoSetupRemote = true;
       merge.conflictStyle  = "zdiff3";
       fetch.prune          = true;
